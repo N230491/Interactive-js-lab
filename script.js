@@ -369,5 +369,65 @@ function placeOrder() {
 // Initialize Application
 (function() {
     displayMenu();
+    initializeParticles();
     console.log("Campus Canteen Application Initialized!");
 })();
+
+
+
+
+const typewriter = new Typewriter('#app', {
+    loop: true,
+    delay:75}
+);
+
+typewriter
+    .typeString('Enjoy delicious food at affordable prices.')
+    .pauseFor(2500)
+    .deleteAll()
+    .start();
+
+function initializeParticles(){
+    particlesJS("particle-js",{
+        particles:{
+            number:{
+                value:80                
+            },
+            color:{
+                value:"#FFD43B"
+            },
+            shape:{
+                type:"star"
+            },
+            size:{
+                value:3
+            },
+            move:{
+                enable:true,
+                speed:3
+            }
+        }
+    });
+}
+initializeParticles();
+
+let vantaEffect = null;
+
+window.addEventListener("DOMContentLoaded", function () {
+
+    vantaEffect = VANTA.BIRDS({
+        el: "#vanta",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200,
+        minWidth: 200,
+        scale: 1,
+        scaleMobile: 1,
+        backgroundColor: 0x070707,
+       color1: 0xFFD43B,
+       color2: 0xFFD43B,
+        backgroundAlpha: 1
+    });
+
+});

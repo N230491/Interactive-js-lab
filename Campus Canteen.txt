@@ -1,0 +1,92 @@
+
+  🍽 Campus Canteen
+
+Fresh Food | Happy Campus
+
+Home <#home> Variables & Scope <#variables> Functions <#functions>
+Events <#events> Event Triggers <#triggers> Popup Boxes <#popups> Food
+Menu <#menu>
+
+
+    Welcome to Campus Canteen!
+
+Enjoy delicious food at affordable prices.
+
+
+    JavaScript Variables & Scope
+
+Explore var, let, const and different types of scope.
+
+Explore Variable Scope
+
+
+    JavaScript Functions
+
+Explore different types of JavaScript functions.
+
+Function Declaration Function Expression Arrow Function Anonymous
+Function IIFE
+
+
+    JavaScript Events
+
+Test different mouse, keyboard and form events.
+
+Test Mouse Events
+
+
+    JavaScript Event Triggers
+
+Add Sample Item Auto Add to Cart Remove Event Listener Generate Custom
+Event
+
+
+    JavaScript Popup Boxes
+
+Alert Box Confirm Order Enter Customer Name
+
+
+    Food Menu & Shopping Cart
+
+
+      Veg Fried Rice
+
+Price: ₹80
+
+Add to Cart
+
+
+      Chicken Biryani
+
+Price: ₹150
+
+Add to Cart
+
+
+      Masala Dosa
+
+Price: ₹60
+
+Add to Cart
+
+
+      Sandwich
+
+Price: ₹50
+
+Add to Cart
+
+
+      Fresh Juice
+
+Price: ₹40
+
+Add to Cart
+
+
+    Shopping Cart 🛒
+
+Place Order
+
+© 2026 Campus Canteen | Interactive JavaScript Lab
+
